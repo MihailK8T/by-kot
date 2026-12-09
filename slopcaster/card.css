@@ -1,0 +1,40 @@
+.product-card--slopcaster .product-icon {
+  display: block;
+  width: clamp(8.4375rem, 14.4vw, 11.7rem);
+  height: auto;
+  translate: -3px 0;
+  mix-blend-mode: screen;
+}
+
+#slopcaster .product-media > video {
+  width: 104%;
+  max-width: none;
+  inset-inline: -2%;
+  object-fit: contain;
+  transform: translateY(-7%);
+  mask-image:
+    linear-gradient(90deg, transparent, #000 11%, #000 89%, transparent),
+    radial-gradient(ellipse 64% 62%, #000 59%, transparent 100%);
+  mask-composite: intersect;
+}
+
+@media (max-width: 767px) {
+  .product-card--slopcaster .product-details {
+    display: contents;
+  }
+
+  .product-card--slopcaster .product-icon {
+    margin: var(--ui-space-24) var(--ui-space-24) 0;
+  }
+
+  #slopcaster .product-media {
+    order: 1;
+    aspect-ratio: 16 / 11;
+  }
+
+  .product-card--slopcaster .product-copy {
+    order: 2;
+    padding: 0 var(--ui-space-24) var(--ui-space-24);
+    gap: var(--ui-space-24);
+  }
+}

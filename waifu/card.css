@@ -1,0 +1,85 @@
+#waifu .product-media {
+  overflow: hidden;
+}
+
+#waifu .product-media > video {
+  object-position: 32% center;
+  transform: scaleX(-1);
+}
+
+#waifu .product-media::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  pointer-events: none;
+}
+
+#waifu .product-text p {
+  color: rgb(255 255 255 / 84%);
+}
+
+#waifu .site-cta {
+  color: var(--primary);
+  background: rgb(255 255 255 / 7%);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 15%);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+
+@media (min-width: 768px) {
+  .products > #waifu {
+    min-height: clamp(460px, 46vw, 610px);
+  }
+
+  #waifu .product-media {
+    position: absolute;
+    inset: 0;
+    grid-area: auto;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+  }
+
+  #waifu .product-media::after {
+    background: linear-gradient(90deg, rgb(4 10 23 / 58%), rgb(4 10 23 / 44%) 32%, transparent 66%);
+  }
+}
+
+@media (max-width: 767px) {
+  #waifu {
+    --waifu-mobile-background: #000;
+    background: var(--waifu-mobile-background);
+  }
+
+  #waifu .product-media {
+    position: relative;
+    inset: auto;
+    aspect-ratio: 1;
+  }
+
+  #waifu .product-media > video {
+    transform: translate(-10%, -8%) scale(-1.4, 1.4);
+    transform-origin: center 64%;
+  }
+
+  #waifu .product-media::after {
+    inset: auto 0 0;
+    height: 38%;
+    background: linear-gradient(to top, var(--waifu-mobile-background) 12%, transparent);
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+    mask-image: linear-gradient(to top, #000 50%, transparent);
+  }
+
+  #waifu .product-details {
+    padding-top: 0;
+  }
+
+  #waifu .product-icon {
+    position: absolute;
+    inset: var(--ui-space-24) auto auto var(--ui-space-24);
+    display: block;
+    width: 48px;
+    height: 48px;
+  }
+}
