@@ -32,5 +32,16 @@
 .product-card--gdz .product-text p{color:#cbbbe8;}
 .product-card--gdz .product-icon{width:64px;height:64px;border-radius:16px;box-shadow:0 8px 22px rgba(0,0,0,.35);}
 
+.product-card--kopilka{background:#0b1f12 !important;--product-background:#0b1f12 !important;border-color:#16351f;}
+.product-card--kopilka .product-media{aspect-ratio:auto !important;align-self:center;display:flex;align-items:center;justify-content:center;padding:24px;overflow:hidden;}
+.product-card--kopilka .kopilka-showcase{width:100%;height:100%;justify-content:center;padding:0;}
+.product-card--kopilka .kopilka-shots{align-items:center;}
+.product-card--kopilka .product-details{justify-content:center;}
+.product-card--kopilka .product-copy{margin-top:0;}
+.product-card--kopilka .product-text p{color:#bfe8cf;}
+.product-card--kopilka .product-icon{width:64px;height:64px;border-radius:16px;box-shadow:0 8px 22px rgba(0,0,0,.35);}
+
+
+
 .kot-brand-img{max-width:min(340px,60vw);height:auto;display:block;}
 .kot-brand-footer-img{max-width:150px;height:auto;display:inline-block;}
